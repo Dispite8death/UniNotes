@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UniNotes - Главная</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="icon" href=";base64,=">
+</head>
+<body>
+<div class="app-container">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">🎓 UniNotes</div>
+    <nav>
+      <a href="index.html" class="nav-item active">🏠 Главная</a>
+      <a href="subjects.html" class="nav-item">📚 Предметы</a>
+      <a href="schedule.html" class="nav-item">📅 Расписание</a>
+      <a href="notes.html" class="nav-item">📝 Конспекты</a>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="subgroup-selector">
+        <label>Подгруппа:</label>
+        <select id="subgroup-select">
+          <option value="1">1 подгруппа</option>
+          <option value="2">2 подгруппа</option>
+        </select>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="content">
+    <!-- Header -->
+    <header class="top-bar">
+      <div class="date-info">
+        <h2 id="current-date">Загрузка...</h2>
+        <span id="week-type-badge" class="badge">Неделя</span>
+      </div>
+      <div class="bell-info" id="bell-status">🔔 Ожидание...</div>
+    </header>
+
+    <!-- Dashboard Content -->
+    <div class="dashboard">
+      <!-- Current & Next Lesson Cards -->
+      <div id="active-lessons-container"></div>
+
+      <!-- Today's Schedule -->
+      <div class="section-card">
+        <h3>📋 Расписание на сегодня</h3>
+        <div id="today-schedule-list"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Homework Drawer (Swipe Panel) -->
+  <div id="hw-drawer-handle" class="drawer-handle">📚</div>
+  <div id="hw-drawer" class="drawer">
+    <div class="drawer-header">
+      <h3>📝 Домашнее задание</h3>
+      <button id="btn-close-drawer" class="btn-close">×</button>
+    </div>
+    <div id="hw-list" class="hw-list"></div>
+  </div>
+</div>
+
+<script src="main.js" defer></script>
+</body>
+</html>

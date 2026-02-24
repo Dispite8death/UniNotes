@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniNotes - Предметы</title>
+    <link rel="stylesheet" href="subjects.css">
+    <link rel="icon" href=";base64,=">
+</head>
+<body>
+<div class="app-container">
+    <aside class="sidebar">
+        <div class="logo">🎓 UniNotes</div>
+        <nav>
+            <a href="index.html" class="nav-item">🏠 Главная</a>
+            <a href="subjects.html" class="nav-item active">📚 Предметы</a>
+            <a href="schedule.html" class="nav-item">📅 Расписание</a>
+            <a href="notes.html" class="nav-item">📝 Конспекты</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <header class="top-bar">
+            <h1>📚 Мои предметы</h1>
+            <button id="btn-add-subject" class="btn-primary">+ Добавить предмет</button>
+        </header>
+
+        <div class="subjects-container">
+            <div id="subjects-grid" class="subjects-grid"></div>
+        </div>
+    </main>
+</div>
+
+<div id="modal-subject" class="modal">
+    <div class="modal-content">
+        <h3 id="modal-title">Добавить предмет</h3>
+        <input type="hidden" id="subject-id">
+        <input type="text" id="subject-name" placeholder="Название предмета" class="modal-input">
+        <input type="text" id="subject-teacher" placeholder="ФИО Преподавателя" class="modal-input">
+        <div class="modal-actions">
+            <button id="btn-modal-cancel" class="btn-cancel">Отмена</button>
+            <button id="btn-modal-save" class="btn-primary">Сохранить</button>
+        </div>
+    </div>
+</div>
+
+<script src="subjects.js" defer></script>
+</body>
+</html>
